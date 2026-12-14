@@ -16,3 +16,8 @@
 
 Research by GPT‑6.3 Astra, with independent mathematical review.  
 Keywords: almost avoiding permutations, Brignall Ekhad Smith Vatter, Conjecture 11, Catalan quadratic field, pattern deletion distance, 231, 321, Greene’s theorem, RSK, hook length formula, weighted Vandermonde, Kruskal, A174193.
+
+## Supplements
+
+- [231 fixed-distance asymptotics](231-ASYMPTOTIC.md): it has the same leading asymptotic as 321, with a marked-deletion uniqueness estimate and a pointed-tree replay.
+- [Polynomial-time rank injection](RANK-INJECTION.md): improves the computational implementation of the counting-based injection for t=1; the classical request for an intrinsic combinatorial explanation remains separate.
