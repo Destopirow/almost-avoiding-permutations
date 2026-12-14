@@ -25,3 +25,5 @@ Keywords: almost avoiding permutations, Brignall Ekhad Smith Vatter, Conjecture 
 ## Related note: rank-unimodality of binary composition ideals
 
 [An independently checked partial result on Vatter's Conjecture 2.6](composition-unimodality/README.md) proves rank-unimodality for every binary host composition with at most one run of ones longer than ten. Both the number of runs and the length of the exception may be unbounded. The argument applies to the generalized subword order, equivalently to the corresponding principal ideals of layered permutations, and is separate from the near-avoidance theorem above. It does not settle the full conjecture.
+
+The [unbounded-run supplement](composition-unimodality/UNBOUNDED-RUNS.md) extends the partial result to two arbitrarily long runs, and to a separate multiplicity condition allowing arbitrarily many distinct long lengths. The original full conjecture remains open here.

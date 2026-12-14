@@ -84,3 +84,7 @@ The [standalone C++ checker](verify-binary-composition-bounded-runs-audit.cpp) u
 g++ -O3 -std=c++17 verify-binary-composition-bounded-runs-audit.cpp -o verify-binary-runs
 ./verify-binary-runs
 ```
+
+## Supplement: unbounded exceptional runs
+
+[Two further binary families](UNBOUNDED-RUNS.md) are now proved: up to two runs of ones longer than ten, both of unrestricted length; or any number of occurring lengths above ten, each used at least four times except possibly one. The supplement includes the uniform log-concavity certificate and a standalone replay. None of these results claims the entire binary case.
