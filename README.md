@@ -21,3 +21,7 @@ Keywords: almost avoiding permutations, Brignall Ekhad Smith Vatter, Conjecture 
 
 - [231 fixed-distance asymptotics](231-ASYMPTOTIC.md): it has the same leading asymptotic as 321, with a marked-deletion uniqueness estimate and a pointed-tree replay.
 - [Polynomial-time rank injection](RANK-INJECTION.md): improves the computational implementation of the counting-based injection for t=1; the classical request for an intrinsic combinatorial explanation remains separate.
+
+## Related note: rank-unimodality of binary composition ideals
+
+[An independently checked partial result on Vatter's Conjecture 2.6](composition-unimodality/README.md) proves rank-unimodality for every binary host composition with at most one run of ones longer than ten. Both the number of runs and the length of the exception may be unbounded. The argument applies to the generalized subword order, equivalently to the corresponding principal ideals of layered permutations, and is separate from the near-avoidance theorem above. It does not settle the full conjecture.
